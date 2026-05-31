@@ -1,0 +1,7 @@
+{
+  "name": "CHIO Productos",
+  "description": "E-commerce landing page para CHIO Productos - tu espacio ideal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
